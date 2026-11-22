@@ -1,0 +1,1 @@
+import{Nn as e,Wo as t,wn as n}from"./ui-C0a8ooUI.js";var r={btn:`_btn_174gm_2`},i=e();function a({to:e,onLeave:a}){let o=t(e=>e.go);return(0,i.jsx)(`button`,{type:`button`,className:r.btn,"aria-label":`Обсудить с Джарвисом`,onClick:()=>{a?.(),o(e)},children:(0,i.jsx)(n,{size:20})})}export{a as t};

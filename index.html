@@ -16,13 +16,30 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Организация жизни" />
     <meta name="format-detection" content="telephone=no" />
-    <!-- скрипт Telegram — только внутри Telegram (в адресе tgWebApp…): в браузере медленный telegram.org держал белый экран -->
-    <script>
-      if (/tgWebApp/.test(location.hash + location.search)) document.write('<script src="https://telegram.org/js/telegram-web-app.js"><\/script>');
-    </script>
-    <script type="module" crossorigin src="./assets/main-CaW2vBkN.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/App-Bj0fYsRj.js">
-    <link rel="stylesheet" crossorigin href="./assets/App-BepxycbR.css">
+    <!-- Telegram Mini App — без скрипта telegram.org: свой мост src/platform/telegram.ts (Денис 22.11: «грузит
+         супердолго» — скрипт грузился до приложения, а telegram.org часто отвечает медленно или не отвечает) -->
+    <script type="module" crossorigin src="./assets/main-l5mssi8R.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui-C0a8ooUI.js">
+    <link rel="modulepreload" crossorigin href="./assets/cache-CN0lJhET.js">
+    <link rel="modulepreload" crossorigin href="./assets/settings-CUVETAOf.js">
+    <link rel="modulepreload" crossorigin href="./assets/clock-DijMv34k.js">
+    <link rel="modulepreload" crossorigin href="./assets/plan-BI5fLFQL.js">
+    <link rel="modulepreload" crossorigin href="./assets/points-gRtU0Oon.js">
+    <link rel="modulepreload" crossorigin href="./assets/profile-DXZ9TVRx.js">
+    <link rel="modulepreload" crossorigin href="./assets/rewards-BR2S5RgY.js">
+    <link rel="modulepreload" crossorigin href="./assets/notes-BzaHq2mB.js">
+    <link rel="modulepreload" crossorigin href="./assets/group-O_I_KlSM.js">
+    <link rel="modulepreload" crossorigin href="./assets/cardAnswers-D1G3ysW4.js">
+    <link rel="modulepreload" crossorigin href="./assets/tint-CEIIZ-tu.js">
+    <link rel="modulepreload" crossorigin href="./assets/potIcons-5RpHIr2A.js">
+    <link rel="modulepreload" crossorigin href="./assets/Sheets.module-BBKTXXlF.js">
+    <link rel="modulepreload" crossorigin href="./assets/aiTexts-D5CDSWLW.js">
+    <link rel="modulepreload" crossorigin href="./assets/App-CHduOUUH.js">
+    <link rel="modulepreload" crossorigin href="./assets/install-BhN5aYej.js">
+    <link rel="stylesheet" crossorigin href="./assets/ui-CCFKuNWv.css">
+    <link rel="stylesheet" crossorigin href="./assets/Sheets-rqw0I2mU.css">
+    <link rel="stylesheet" crossorigin href="./assets/App-D6T9hZTH.css">
     <link rel="stylesheet" crossorigin href="./assets/main-DSAzUtoB.css">
   </head>
   <body>
