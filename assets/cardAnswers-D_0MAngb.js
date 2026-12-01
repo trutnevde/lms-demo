@@ -1,1 +1,0 @@
-import{cs as e}from"./ui-B19afNak.js";var t=e((e,t)=>({answers:{},answer:(n,r,i)=>e({answers:{...t().answers,[n]:{choice:r,msg:i}}})}));export{t};

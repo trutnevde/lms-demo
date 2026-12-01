@@ -1,0 +1,1 @@
+import{cs as e}from"./ui-DZU5CQ20.js";var t=e((e,t)=>({answers:{},answer:(n,r,i)=>e({answers:{...t().answers,[n]:{choice:r,msg:i}}})}));export{t};

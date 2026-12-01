@@ -1,0 +1,1 @@
+import{So as e,cs as t,vo as n}from"./ui-DZU5CQ20.js";var r=t(()=>({today:e(),minutes:n()}));typeof window<`u`&&window.setInterval(()=>{let t=e(),i=n(),a=r.getState();(a.today!==t||a.minutes!==i)&&r.setState({today:t,minutes:i})},3e4);var i=()=>r(e=>e.today),a=()=>r(e=>e.minutes);export{a as n,i as r,r as t};
