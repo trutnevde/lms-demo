@@ -1,1 +1,0 @@
-import{Lo as e,Qa as t,Xa as n,ns as r}from"./ui-C0a8ooUI.js";import{a as i}from"./cache-CN0lJhET.js";var a=()=>({entries:[]}),o=r()((e,t)=>({...a(),has:e=>t().entries.some(t=>t.ref===e)}));i(`points`,{apply:e=>o.setState(e),empty:a});var s=e=>n(e.entries),c=n=>t(n.entries,e());export{c as n,o as r,s as t};

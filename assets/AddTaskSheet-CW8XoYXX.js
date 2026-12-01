@@ -1,1 +1,0 @@
-import{t as e}from"./AddSheet-Cc8n67xJ.js";import{Nn as t}from"./ui-C0a8ooUI.js";var n=t();function r(){return(0,n.jsx)(e,{initial:`task`})}export{r as default};

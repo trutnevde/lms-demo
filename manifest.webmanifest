@@ -1,8 +1,8 @@
 {
-  "name": "Организация жизни",
-  "short_name": "Организация жизни",
-  "description": "Цели, задачи, привычки и баллы. Помощник Джарвис.",
-  "lang": "ru",
+  "name": "Velli",
+  "short_name": "Velli",
+  "description": "Goals, tasks, habits and points with Jarvis, your AI assistant.",
+  "lang": "en",
   "dir": "ltr",
   "id": "./",
   "start_url": "./",
