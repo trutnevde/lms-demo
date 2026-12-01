@@ -1,0 +1,1 @@
+import{t as e}from"./AddSheet-81B2WlHZ.js";import{Fn as t}from"./ui-Pqq94Wbb.js";var n=t();function r(){return(0,n.jsx)(e,{initial:`habit`})}export{r as default};

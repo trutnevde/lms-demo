@@ -1,0 +1,1 @@
+import{Do as e,ds as t,jo as n}from"./ui-Pqq94Wbb.js";var r=t(()=>({today:n(),minutes:e()}));typeof window<`u`&&window.setInterval(()=>{let t=n(),i=e(),a=r.getState();(a.today!==t||a.minutes!==i)&&r.setState({today:t,minutes:i})},3e4);var i=()=>r(e=>e.today),a=()=>r(e=>e.minutes);export{a as n,i as r,r as t};

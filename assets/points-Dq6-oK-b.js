@@ -1,0 +1,1 @@
+import{Aa as e,Ma as t,ds as n,jo as r}from"./ui-Pqq94Wbb.js";import{a as i}from"./cache-DsXRysu8.js";var a=()=>({entries:[]}),o=n()((e,t)=>({...a(),has:e=>t().entries.some(t=>t.ref===e)}));i(`points`,{apply:e=>o.setState(e),empty:a});var s=t=>e(t.entries),c=e=>t(e.entries,r());export{c as n,o as r,s as t};

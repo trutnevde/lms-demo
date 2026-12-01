@@ -1,0 +1,1 @@
+import{ds as e}from"./ui-Pqq94Wbb.js";var t=e((e,t)=>({answers:{},answer:(n,r,i)=>e({answers:{...t().answers,[n]:{choice:r,msg:i}}})}));export{t};
