@@ -1,0 +1,1 @@
+import{t as e}from"./AddSheet-D556rppg.js";import{On as t}from"./ui-Bn-hdGbA.js";var n=t();function r(){return(0,n.jsx)(e,{initial:`habit`})}export{r as default};

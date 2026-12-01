@@ -1,1 +1,0 @@
-import{t as e}from"./AddSheet-CPeeGMDS.js";import{On as t}from"./ui-DZU5CQ20.js";var n=t();function r(){return(0,n.jsx)(e,{initial:`task`})}export{r as default};

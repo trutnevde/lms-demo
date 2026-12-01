@@ -1,1 +1,0 @@
-import{Ca as e,So as t,Ta as n,cs as r}from"./ui-DZU5CQ20.js";import{a as i}from"./cache-Bz0MoVUN.js";var a=()=>({entries:[]}),o=r()((e,t)=>({...a(),has:e=>t().entries.some(t=>t.ref===e)}));i(`points`,{apply:e=>o.setState(e),empty:a});var s=t=>e(t.entries),c=e=>n(e.entries,t());export{c as n,o as r,s as t};
