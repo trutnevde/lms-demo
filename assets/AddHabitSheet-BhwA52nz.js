@@ -1,0 +1,1 @@
+import{t as e}from"./AddSheet--kgRSsIL.js";import{Nn as t}from"./ui-CvPloEIn.js";var n=t();function r(){return(0,n.jsx)(e,{initial:`habit`})}export{r as default};

@@ -1,1 +1,0 @@
-import{ss as e}from"./ui-CyPbMJwR.js";var t=e((e,t)=>({answers:{},answer:(n,r,i)=>e({answers:{...t().answers,[n]:{choice:r,msg:i}}})}));export{t};
